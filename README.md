@@ -10,7 +10,18 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
-2. Start the app
+2. Create the local environment file and set the API URL and Stripe publishable key:
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+   `EXPO_PUBLIC_` values are included in the client app bundle. Use them only for
+   public configuration (such as API URLs and Stripe publishable keys); never put
+   passwords, private API keys, or Stripe secret keys here. Keep private secrets
+   on the backend.
+
+3. Start the app
 
    ```bash
    npx expo start
